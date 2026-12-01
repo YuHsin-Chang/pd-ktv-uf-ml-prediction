@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+catboost_info/
+.env
+# 分析程式的輸入與輸出（資料不公開）
+/data/
+/log/
+/fig/
+/model/

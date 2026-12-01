@@ -1,0 +1,6 @@
+.git
+analysis
+**/node_modules
+**/__pycache__
+**/*.pyc
+app/frontend/dist

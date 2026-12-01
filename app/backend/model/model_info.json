@@ -1,0 +1,1252 @@
+{
+  "generated_at": "2026-12-01T00:13:11",
+  "split": "Patient-level split (GroupShuffleSplit by patient), test_size=0.3, random_state=142",
+  "notes_on_split": "同一位病人的所有紀錄只會出現在 train 或 test 其中一邊，不會洩漏",
+  "ktv": [
+    {
+      "pd_type": "CAPD",
+      "version": "without_prior",
+      "label": "無前次處方",
+      "label_en": "Without prior prescription",
+      "algorithm": "CatBoostRegressor",
+      "n_test": 568,
+      "mae": 0.2018,
+      "rmse": 0.2906,
+      "r2": 0.426
+    },
+    {
+      "pd_type": "CAPD",
+      "version": "with_prior",
+      "label": "有前次處方",
+      "label_en": "With prior prescription",
+      "algorithm": "CatBoostRegressor",
+      "n_test": 439,
+      "mae": 0.1792,
+      "rmse": 0.2321,
+      "r2": 0.5672
+    },
+    {
+      "pd_type": "APD",
+      "version": "without_prior",
+      "label": "無前次處方",
+      "label_en": "Without prior prescription",
+      "algorithm": "CatBoostRegressor",
+      "n_test": 176,
+      "mae": 0.2665,
+      "rmse": 0.3556,
+      "r2": 0.0437
+    },
+    {
+      "pd_type": "APD",
+      "version": "with_prior",
+      "label": "有前次處方",
+      "label_en": "With prior prescription",
+      "algorithm": "RandomForestRegressor",
+      "n_test": 120,
+      "mae": 0.2861,
+      "rmse": 0.3764,
+      "r2": -0.0937
+    }
+  ],
+  "ktv_error_curve": {
+    "CAPD_without_prior": [
+      {
+        "ktv": 0.8,
+        "n": 6,
+        "mae": 0.324,
+        "median_ae": 0.324,
+        "ci": [
+          0.199,
+          0.447
+        ]
+      },
+      {
+        "ktv": 0.85,
+        "n": 9,
+        "mae": 0.448,
+        "median_ae": 0.463,
+        "ci": [
+          0.299,
+          0.603
+        ]
+      },
+      {
+        "ktv": 0.9,
+        "n": 13,
+        "mae": 0.335,
+        "median_ae": 0.246,
+        "ci": [
+          0.194,
+          0.484
+        ]
+      },
+      {
+        "ktv": 0.95,
+        "n": 12,
+        "mae": 0.324,
+        "median_ae": 0.204,
+        "ci": [
+          0.184,
+          0.484
+        ]
+      },
+      {
+        "ktv": 1.0,
+        "n": 13,
+        "mae": 0.33,
+        "median_ae": 0.246,
+        "ci": [
+          0.185,
+          0.477
+        ]
+      },
+      {
+        "ktv": 1.05,
+        "n": 18,
+        "mae": 0.421,
+        "median_ae": 0.203,
+        "ci": [
+          0.196,
+          0.72
+        ]
+      },
+      {
+        "ktv": 1.1,
+        "n": 26,
+        "mae": 0.356,
+        "median_ae": 0.18,
+        "ci": [
+          0.191,
+          0.589
+        ]
+      },
+      {
+        "ktv": 1.15,
+        "n": 34,
+        "mae": 0.324,
+        "median_ae": 0.204,
+        "ci": [
+          0.193,
+          0.506
+        ]
+      },
+      {
+        "ktv": 1.2,
+        "n": 39,
+        "mae": 0.33,
+        "median_ae": 0.21,
+        "ci": [
+          0.212,
+          0.483
+        ]
+      },
+      {
+        "ktv": 1.25,
+        "n": 54,
+        "mae": 0.298,
+        "median_ae": 0.207,
+        "ci": [
+          0.21,
+          0.415
+        ]
+      },
+      {
+        "ktv": 1.3,
+        "n": 59,
+        "mae": 0.299,
+        "median_ae": 0.226,
+        "ci": [
+          0.217,
+          0.404
+        ]
+      },
+      {
+        "ktv": 1.35,
+        "n": 81,
+        "mae": 0.257,
+        "median_ae": 0.227,
+        "ci": [
+          0.214,
+          0.304
+        ]
+      },
+      {
+        "ktv": 1.4,
+        "n": 85,
+        "mae": 0.243,
+        "median_ae": 0.213,
+        "ci": [
+          0.203,
+          0.29
+        ]
+      },
+      {
+        "ktv": 1.45,
+        "n": 101,
+        "mae": 0.233,
+        "median_ae": 0.209,
+        "ci": [
+          0.199,
+          0.273
+        ]
+      },
+      {
+        "ktv": 1.5,
+        "n": 123,
+        "mae": 0.219,
+        "median_ae": 0.174,
+        "ci": [
+          0.186,
+          0.255
+        ]
+      },
+      {
+        "ktv": 1.55,
+        "n": 145,
+        "mae": 0.199,
+        "median_ae": 0.162,
+        "ci": [
+          0.169,
+          0.232
+        ]
+      },
+      {
+        "ktv": 1.6,
+        "n": 181,
+        "mae": 0.2,
+        "median_ae": 0.158,
+        "ci": [
+          0.175,
+          0.23
+        ]
+      },
+      {
+        "ktv": 1.65,
+        "n": 202,
+        "mae": 0.178,
+        "median_ae": 0.139,
+        "ci": [
+          0.155,
+          0.201
+        ]
+      },
+      {
+        "ktv": 1.7,
+        "n": 262,
+        "mae": 0.18,
+        "median_ae": 0.141,
+        "ci": [
+          0.161,
+          0.201
+        ]
+      },
+      {
+        "ktv": 1.75,
+        "n": 298,
+        "mae": 0.17,
+        "median_ae": 0.128,
+        "ci": [
+          0.151,
+          0.189
+        ]
+      },
+      {
+        "ktv": 1.8,
+        "n": 297,
+        "mae": 0.173,
+        "median_ae": 0.134,
+        "ci": [
+          0.156,
+          0.191
+        ]
+      },
+      {
+        "ktv": 1.85,
+        "n": 297,
+        "mae": 0.173,
+        "median_ae": 0.137,
+        "ci": [
+          0.157,
+          0.191
+        ]
+      },
+      {
+        "ktv": 1.9,
+        "n": 279,
+        "mae": 0.168,
+        "median_ae": 0.134,
+        "ci": [
+          0.151,
+          0.186
+        ]
+      },
+      {
+        "ktv": 1.95,
+        "n": 246,
+        "mae": 0.176,
+        "median_ae": 0.139,
+        "ci": [
+          0.158,
+          0.196
+        ]
+      },
+      {
+        "ktv": 2.0,
+        "n": 178,
+        "mae": 0.185,
+        "median_ae": 0.141,
+        "ci": [
+          0.16,
+          0.212
+        ]
+      },
+      {
+        "ktv": 2.05,
+        "n": 124,
+        "mae": 0.203,
+        "median_ae": 0.177,
+        "ci": [
+          0.175,
+          0.237
+        ]
+      },
+      {
+        "ktv": 2.1,
+        "n": 94,
+        "mae": 0.2,
+        "median_ae": 0.167,
+        "ci": [
+          0.167,
+          0.239
+        ]
+      },
+      {
+        "ktv": 2.15,
+        "n": 59,
+        "mae": 0.234,
+        "median_ae": 0.205,
+        "ci": [
+          0.189,
+          0.295
+        ]
+      },
+      {
+        "ktv": 2.2,
+        "n": 32,
+        "mae": 0.266,
+        "median_ae": 0.235,
+        "ci": [
+          0.195,
+          0.366
+        ]
+      }
+    ],
+    "CAPD_with_prior": [
+      {
+        "ktv": 0.8,
+        "n": 8,
+        "mae": 0.279,
+        "median_ae": 0.117,
+        "ci": [
+          0.096,
+          0.49
+        ]
+      },
+      {
+        "ktv": 0.85,
+        "n": 6,
+        "mae": 0.364,
+        "median_ae": 0.302,
+        "ci": [
+          0.154,
+          0.607
+        ]
+      },
+      {
+        "ktv": 0.9,
+        "n": 7,
+        "mae": 0.394,
+        "median_ae": 0.45,
+        "ci": [
+          0.185,
+          0.604
+        ]
+      },
+      {
+        "ktv": 0.95,
+        "n": 6,
+        "mae": 0.435,
+        "median_ae": 0.513,
+        "ci": [
+          0.218,
+          0.65
+        ]
+      },
+      {
+        "ktv": 1.0,
+        "n": 4,
+        "mae": 0.432,
+        "median_ae": 0.513,
+        "ci": [
+          0.183,
+          0.612
+        ]
+      },
+      {
+        "ktv": 1.05,
+        "n": 6,
+        "mae": 0.29,
+        "median_ae": 0.182,
+        "ci": [
+          0.112,
+          0.469
+        ]
+      },
+      {
+        "ktv": 1.1,
+        "n": 9,
+        "mae": 0.236,
+        "median_ae": 0.19,
+        "ci": [
+          0.132,
+          0.355
+        ]
+      },
+      {
+        "ktv": 1.15,
+        "n": 15,
+        "mae": 0.247,
+        "median_ae": 0.19,
+        "ci": [
+          0.147,
+          0.356
+        ]
+      },
+      {
+        "ktv": 1.2,
+        "n": 16,
+        "mae": 0.25,
+        "median_ae": 0.205,
+        "ci": [
+          0.162,
+          0.346
+        ]
+      },
+      {
+        "ktv": 1.25,
+        "n": 24,
+        "mae": 0.214,
+        "median_ae": 0.165,
+        "ci": [
+          0.148,
+          0.285
+        ]
+      },
+      {
+        "ktv": 1.3,
+        "n": 26,
+        "mae": 0.215,
+        "median_ae": 0.165,
+        "ci": [
+          0.156,
+          0.283
+        ]
+      },
+      {
+        "ktv": 1.35,
+        "n": 35,
+        "mae": 0.21,
+        "median_ae": 0.185,
+        "ci": [
+          0.158,
+          0.269
+        ]
+      },
+      {
+        "ktv": 1.4,
+        "n": 44,
+        "mae": 0.205,
+        "median_ae": 0.195,
+        "ci": [
+          0.163,
+          0.251
+        ]
+      },
+      {
+        "ktv": 1.45,
+        "n": 62,
+        "mae": 0.195,
+        "median_ae": 0.207,
+        "ci": [
+          0.165,
+          0.226
+        ]
+      },
+      {
+        "ktv": 1.5,
+        "n": 75,
+        "mae": 0.192,
+        "median_ae": 0.185,
+        "ci": [
+          0.166,
+          0.219
+        ]
+      },
+      {
+        "ktv": 1.55,
+        "n": 102,
+        "mae": 0.178,
+        "median_ae": 0.167,
+        "ci": [
+          0.156,
+          0.2
+        ]
+      },
+      {
+        "ktv": 1.6,
+        "n": 143,
+        "mae": 0.193,
+        "median_ae": 0.168,
+        "ci": [
+          0.172,
+          0.217
+        ]
+      },
+      {
+        "ktv": 1.65,
+        "n": 172,
+        "mae": 0.176,
+        "median_ae": 0.149,
+        "ci": [
+          0.155,
+          0.197
+        ]
+      },
+      {
+        "ktv": 1.7,
+        "n": 209,
+        "mae": 0.169,
+        "median_ae": 0.135,
+        "ci": [
+          0.151,
+          0.187
+        ]
+      },
+      {
+        "ktv": 1.75,
+        "n": 237,
+        "mae": 0.162,
+        "median_ae": 0.125,
+        "ci": [
+          0.143,
+          0.181
+        ]
+      },
+      {
+        "ktv": 1.8,
+        "n": 259,
+        "mae": 0.159,
+        "median_ae": 0.124,
+        "ci": [
+          0.143,
+          0.177
+        ]
+      },
+      {
+        "ktv": 1.85,
+        "n": 249,
+        "mae": 0.173,
+        "median_ae": 0.132,
+        "ci": [
+          0.155,
+          0.192
+        ]
+      },
+      {
+        "ktv": 1.9,
+        "n": 238,
+        "mae": 0.164,
+        "median_ae": 0.126,
+        "ci": [
+          0.147,
+          0.182
+        ]
+      },
+      {
+        "ktv": 1.95,
+        "n": 204,
+        "mae": 0.172,
+        "median_ae": 0.135,
+        "ci": [
+          0.154,
+          0.193
+        ]
+      },
+      {
+        "ktv": 2.0,
+        "n": 161,
+        "mae": 0.176,
+        "median_ae": 0.136,
+        "ci": [
+          0.154,
+          0.2
+        ]
+      },
+      {
+        "ktv": 2.05,
+        "n": 111,
+        "mae": 0.19,
+        "median_ae": 0.169,
+        "ci": [
+          0.165,
+          0.217
+        ]
+      },
+      {
+        "ktv": 2.1,
+        "n": 78,
+        "mae": 0.206,
+        "median_ae": 0.177,
+        "ci": [
+          0.177,
+          0.237
+        ]
+      },
+      {
+        "ktv": 2.15,
+        "n": 54,
+        "mae": 0.176,
+        "median_ae": 0.136,
+        "ci": [
+          0.145,
+          0.209
+        ]
+      },
+      {
+        "ktv": 2.2,
+        "n": 22,
+        "mae": 0.168,
+        "median_ae": 0.166,
+        "ci": [
+          0.13,
+          0.205
+        ]
+      }
+    ],
+    "APD_without_prior": [
+      {
+        "ktv": 0.8,
+        "n": 0,
+        "mae": null,
+        "ci": null,
+        "median_ae": null
+      },
+      {
+        "ktv": 0.85,
+        "n": 0,
+        "mae": null,
+        "ci": null,
+        "median_ae": null
+      },
+      {
+        "ktv": 0.9,
+        "n": 0,
+        "mae": null,
+        "ci": null,
+        "median_ae": null
+      },
+      {
+        "ktv": 0.95,
+        "n": 0,
+        "mae": null,
+        "ci": null,
+        "median_ae": null
+      },
+      {
+        "ktv": 1.0,
+        "n": 1,
+        "mae": 0.626,
+        "median_ae": 0.626,
+        "ci": null
+      },
+      {
+        "ktv": 1.05,
+        "n": 4,
+        "mae": 0.638,
+        "median_ae": 0.585,
+        "ci": [
+          0.351,
+          0.978
+        ]
+      },
+      {
+        "ktv": 1.1,
+        "n": 14,
+        "mae": 0.518,
+        "median_ae": 0.365,
+        "ci": [
+          0.303,
+          0.736
+        ]
+      },
+      {
+        "ktv": 1.15,
+        "n": 21,
+        "mae": 0.484,
+        "median_ae": 0.41,
+        "ci": [
+          0.32,
+          0.667
+        ]
+      },
+      {
+        "ktv": 1.2,
+        "n": 35,
+        "mae": 0.384,
+        "median_ae": 0.262,
+        "ci": [
+          0.273,
+          0.503
+        ]
+      },
+      {
+        "ktv": 1.25,
+        "n": 43,
+        "mae": 0.366,
+        "median_ae": 0.259,
+        "ci": [
+          0.269,
+          0.47
+        ]
+      },
+      {
+        "ktv": 1.3,
+        "n": 46,
+        "mae": 0.337,
+        "median_ae": 0.249,
+        "ci": [
+          0.248,
+          0.437
+        ]
+      },
+      {
+        "ktv": 1.35,
+        "n": 56,
+        "mae": 0.308,
+        "median_ae": 0.228,
+        "ci": [
+          0.233,
+          0.389
+        ]
+      },
+      {
+        "ktv": 1.4,
+        "n": 60,
+        "mae": 0.271,
+        "median_ae": 0.233,
+        "ci": [
+          0.22,
+          0.325
+        ]
+      },
+      {
+        "ktv": 1.45,
+        "n": 66,
+        "mae": 0.244,
+        "median_ae": 0.224,
+        "ci": [
+          0.205,
+          0.288
+        ]
+      },
+      {
+        "ktv": 1.5,
+        "n": 67,
+        "mae": 0.253,
+        "median_ae": 0.23,
+        "ci": [
+          0.216,
+          0.292
+        ]
+      },
+      {
+        "ktv": 1.55,
+        "n": 74,
+        "mae": 0.231,
+        "median_ae": 0.216,
+        "ci": [
+          0.196,
+          0.267
+        ]
+      },
+      {
+        "ktv": 1.6,
+        "n": 76,
+        "mae": 0.242,
+        "median_ae": 0.224,
+        "ci": [
+          0.209,
+          0.278
+        ]
+      },
+      {
+        "ktv": 1.65,
+        "n": 77,
+        "mae": 0.228,
+        "median_ae": 0.185,
+        "ci": [
+          0.19,
+          0.264
+        ]
+      },
+      {
+        "ktv": 1.7,
+        "n": 74,
+        "mae": 0.218,
+        "median_ae": 0.17,
+        "ci": [
+          0.18,
+          0.26
+        ]
+      },
+      {
+        "ktv": 1.75,
+        "n": 73,
+        "mae": 0.219,
+        "median_ae": 0.164,
+        "ci": [
+          0.177,
+          0.264
+        ]
+      },
+      {
+        "ktv": 1.8,
+        "n": 65,
+        "mae": 0.211,
+        "median_ae": 0.155,
+        "ci": [
+          0.165,
+          0.264
+        ]
+      },
+      {
+        "ktv": 1.85,
+        "n": 55,
+        "mae": 0.22,
+        "median_ae": 0.155,
+        "ci": [
+          0.168,
+          0.277
+        ]
+      },
+      {
+        "ktv": 1.9,
+        "n": 50,
+        "mae": 0.216,
+        "median_ae": 0.156,
+        "ci": [
+          0.166,
+          0.276
+        ]
+      },
+      {
+        "ktv": 1.95,
+        "n": 38,
+        "mae": 0.237,
+        "median_ae": 0.193,
+        "ci": [
+          0.179,
+          0.308
+        ]
+      },
+      {
+        "ktv": 2.0,
+        "n": 28,
+        "mae": 0.258,
+        "median_ae": 0.185,
+        "ci": [
+          0.185,
+          0.339
+        ]
+      },
+      {
+        "ktv": 2.05,
+        "n": 16,
+        "mae": 0.292,
+        "median_ae": 0.24,
+        "ci": [
+          0.205,
+          0.394
+        ]
+      },
+      {
+        "ktv": 2.1,
+        "n": 9,
+        "mae": 0.311,
+        "median_ae": 0.254,
+        "ci": [
+          0.203,
+          0.432
+        ]
+      },
+      {
+        "ktv": 2.15,
+        "n": 4,
+        "mae": 0.476,
+        "median_ae": 0.48,
+        "ci": [
+          0.342,
+          0.61
+        ]
+      },
+      {
+        "ktv": 2.2,
+        "n": 3,
+        "mae": 0.507,
+        "median_ae": 0.577,
+        "ci": [
+          0.299,
+          0.644
+        ]
+      }
+    ],
+    "APD_with_prior": [
+      {
+        "ktv": 0.8,
+        "n": 0,
+        "mae": null,
+        "ci": null,
+        "median_ae": null
+      },
+      {
+        "ktv": 0.85,
+        "n": 0,
+        "mae": null,
+        "ci": null,
+        "median_ae": null
+      },
+      {
+        "ktv": 0.9,
+        "n": 0,
+        "mae": null,
+        "ci": null,
+        "median_ae": null
+      },
+      {
+        "ktv": 0.95,
+        "n": 0,
+        "mae": null,
+        "ci": null,
+        "median_ae": null
+      },
+      {
+        "ktv": 1.0,
+        "n": 1,
+        "mae": 0.057,
+        "median_ae": 0.057,
+        "ci": null
+      },
+      {
+        "ktv": 1.05,
+        "n": 2,
+        "mae": 0.314,
+        "median_ae": 0.314,
+        "ci": null
+      },
+      {
+        "ktv": 1.1,
+        "n": 14,
+        "mae": 0.533,
+        "median_ae": 0.393,
+        "ci": [
+          0.331,
+          0.746
+        ]
+      },
+      {
+        "ktv": 1.15,
+        "n": 22,
+        "mae": 0.436,
+        "median_ae": 0.306,
+        "ci": [
+          0.293,
+          0.596
+        ]
+      },
+      {
+        "ktv": 1.2,
+        "n": 25,
+        "mae": 0.42,
+        "median_ae": 0.317,
+        "ci": [
+          0.291,
+          0.562
+        ]
+      },
+      {
+        "ktv": 1.25,
+        "n": 38,
+        "mae": 0.353,
+        "median_ae": 0.283,
+        "ci": [
+          0.261,
+          0.458
+        ]
+      },
+      {
+        "ktv": 1.3,
+        "n": 45,
+        "mae": 0.364,
+        "median_ae": 0.294,
+        "ci": [
+          0.281,
+          0.451
+        ]
+      },
+      {
+        "ktv": 1.35,
+        "n": 49,
+        "mae": 0.345,
+        "median_ae": 0.291,
+        "ci": [
+          0.267,
+          0.426
+        ]
+      },
+      {
+        "ktv": 1.4,
+        "n": 44,
+        "mae": 0.27,
+        "median_ae": 0.269,
+        "ci": [
+          0.216,
+          0.322
+        ]
+      },
+      {
+        "ktv": 1.45,
+        "n": 41,
+        "mae": 0.273,
+        "median_ae": 0.282,
+        "ci": [
+          0.221,
+          0.328
+        ]
+      },
+      {
+        "ktv": 1.5,
+        "n": 43,
+        "mae": 0.259,
+        "median_ae": 0.266,
+        "ci": [
+          0.209,
+          0.313
+        ]
+      },
+      {
+        "ktv": 1.55,
+        "n": 36,
+        "mae": 0.254,
+        "median_ae": 0.235,
+        "ci": [
+          0.199,
+          0.31
+        ]
+      },
+      {
+        "ktv": 1.6,
+        "n": 31,
+        "mae": 0.236,
+        "median_ae": 0.209,
+        "ci": [
+          0.186,
+          0.289
+        ]
+      },
+      {
+        "ktv": 1.65,
+        "n": 29,
+        "mae": 0.268,
+        "median_ae": 0.247,
+        "ci": [
+          0.203,
+          0.351
+        ]
+      },
+      {
+        "ktv": 1.7,
+        "n": 37,
+        "mae": 0.249,
+        "median_ae": 0.175,
+        "ci": [
+          0.182,
+          0.324
+        ]
+      },
+      {
+        "ktv": 1.75,
+        "n": 45,
+        "mae": 0.233,
+        "median_ae": 0.192,
+        "ci": [
+          0.176,
+          0.296
+        ]
+      },
+      {
+        "ktv": 1.8,
+        "n": 43,
+        "mae": 0.227,
+        "median_ae": 0.175,
+        "ci": [
+          0.166,
+          0.297
+        ]
+      },
+      {
+        "ktv": 1.85,
+        "n": 40,
+        "mae": 0.243,
+        "median_ae": 0.196,
+        "ci": [
+          0.18,
+          0.312
+        ]
+      },
+      {
+        "ktv": 1.9,
+        "n": 38,
+        "mae": 0.229,
+        "median_ae": 0.193,
+        "ci": [
+          0.168,
+          0.302
+        ]
+      },
+      {
+        "ktv": 1.95,
+        "n": 36,
+        "mae": 0.204,
+        "median_ae": 0.174,
+        "ci": [
+          0.15,
+          0.268
+        ]
+      },
+      {
+        "ktv": 2.0,
+        "n": 23,
+        "mae": 0.211,
+        "median_ae": 0.201,
+        "ci": [
+          0.157,
+          0.263
+        ]
+      },
+      {
+        "ktv": 2.05,
+        "n": 10,
+        "mae": 0.214,
+        "median_ae": 0.2,
+        "ci": [
+          0.138,
+          0.295
+        ]
+      },
+      {
+        "ktv": 2.1,
+        "n": 7,
+        "mae": 0.28,
+        "median_ae": 0.242,
+        "ci": [
+          0.213,
+          0.354
+        ]
+      },
+      {
+        "ktv": 2.15,
+        "n": 4,
+        "mae": 0.286,
+        "median_ae": 0.262,
+        "ci": [
+          0.184,
+          0.389
+        ]
+      },
+      {
+        "ktv": 2.2,
+        "n": 5,
+        "mae": 0.379,
+        "median_ae": 0.398,
+        "ci": [
+          0.263,
+          0.484
+        ]
+      }
+    ]
+  },
+  "ktv_error_curve_note": "滑動視窗 ±0.15、依『預測 Kt/V』分段的平均絕對誤差與 95% bootstrap CI。CI 很寬代表該區段訓練樣本稀疏、無法判定準確度。",
+  "uf": [
+    {
+      "pd_type": "CAPD",
+      "version": "without_prior",
+      "n_test": 563,
+      "coverage_q10_q90": 0.7869,
+      "median_interval_ml": 1025.7,
+      "median_abs_err_q50_ml": 240.2
+    },
+    {
+      "pd_type": "CAPD",
+      "version": "with_prior",
+      "n_test": 436,
+      "coverage_q10_q90": 0.7706,
+      "median_interval_ml": 946.3,
+      "median_abs_err_q50_ml": 262.9
+    },
+    {
+      "pd_type": "APD",
+      "version": "without_prior",
+      "n_test": 166,
+      "coverage_q10_q90": 0.7952,
+      "median_interval_ml": 959.4,
+      "median_abs_err_q50_ml": 251.5
+    },
+    {
+      "pd_type": "APD",
+      "version": "with_prior",
+      "n_test": 113,
+      "coverage_q10_q90": 0.8142,
+      "median_interval_ml": 907.6,
+      "median_abs_err_q50_ml": 191.3
+    }
+  ],
+  "notes_on_split_en": "All records of a patient are in either train or test, never both (no leakage).",
+  "caveats": {
+    "zh": [
+      "本系統僅供研究使用（Research use only），非醫療器材，不可取代臨床判斷。所有處方建議都必須由醫師評估後才可使用。",
+      "使用本研究的模型（CatBoost）：無前次資料時 R² ≈ 0.43、MAE ≈ 0.20；有前次資料時 R² ≈ 0.57、MAE ≈ 0.18（CAPD held-out test set）。模型約可解釋 43–57% 的 Kt/V 變異，典型誤差約為目標值 1.7 的 11–12%。",
+      "模型預測的是「腹膜 Kt/V」。畫面上的總 Kt/V 是目標腹膜 Kt/V 加上輸入的殘餘腎 Kt/V，用來對照充分性門檻。",
+      "殘餘腎 Kt/V 不是模型的輸入特徵，只用來計算總 Kt/V，不影響推薦的處方。",
+      "處方以 5 個變數輸入模型：總量/TBW、icodextrin（7.5%）體積占比、葡萄糖加權濃度、總停留時間、icodextrin 停留時間；有前次資料時前次處方也用同樣 5 個變數（體積同樣除以 TBW）。",
+      "模型對「總量/TBW」與「葡萄糖加權濃度」加了單調遞增約束：加大總量或提高葡萄糖濃度，預測 Kt/V 不會下降。但因為 Kt/V 主要由總量決定，總量相同的不同配方預測值本來就很接近，個別處方之間 0.0X 等級的差距不具意義。",
+      "UF 顯示的是 q10~q90 預測區間，代表「約八成的實際值會落在此範圍」，不是保證範圍，也不是單點預測。",
+      "本版僅開放 CAPD。APD 模型預測力不足（test set R² ≈ -0.09–0.04），暫不提供。",
+      "推薦處方是以 Monte Carlo 隨機採樣產生，每次送出的結果可能略有不同；可用的體積與停留時間候選值受訓練資料分佈限制。",
+      "訓練資料為單中心回溯性資料（CAPD 1,829 筆處方），套用於其他醫療院所或族群時效能可能下降。",
+      "推薦結果只保證符合系統內建的採樣規則與模型預測區間，不保證個別病患的臨床適用性與安全性（如腹膜炎風險、葡萄糖負荷、腹壓耐受度等皆未納入）。"
+    ],
+    "en": [
+      "Research use only; not a medical device. It does not replace clinical judgement; every suggested prescription must be reviewed by a physician.",
+      "Uses the models from this study (CatBoost): without prior data R² ≈ 0.43, MAE ≈ 0.20; with prior data R² ≈ 0.57, MAE ≈ 0.18 (CAPD held-out test set). The model explains roughly 43–57% of the variance in Kt/V; typical error is about 11–12% of a 1.7 target.",
+      "The models predict peritoneal Kt/V only. The total Kt/V shown is the target peritoneal Kt/V plus the residual renal Kt/V entered, for comparison with adequacy targets.",
+      "Residual renal Kt/V is not a model input; it is used only to compute total Kt/V and does not affect the recommended prescriptions.",
+      "Prescriptions enter the model as 5 variables: total volume/TBW, icodextrin (7.5%) volume share, volume-weighted glucose concentration, total dwell and icodextrin dwell. With prior data, the prior prescription is encoded the same way (volume also divided by TBW).",
+      "Total volume/TBW and weighted glucose concentration are constrained to be monotonically increasing: more volume or a higher glucose concentration never lowers predicted Kt/V. Because Kt/V is driven mainly by total volume, regimens with the same total volume still predict very similar Kt/V, so differences of a few hundredths between candidates are not meaningful.",
+      "UF is shown as a q10–q90 prediction interval — roughly 80% of actual values fall inside it. It is neither a guarantee nor a point estimate.",
+      "This release covers CAPD only. APD models are withheld due to unsatisfactory predictive performance (test-set R² ≈ -0.09–0.04).",
+      "Recommendations come from Monte Carlo sampling, so repeated submissions may differ slightly. Candidate volumes and dwell times are bounded by the training distribution.",
+      "Training data is single-centre and retrospective (1,829 CAPD prescriptions); performance may degrade in other centres or populations.",
+      "Results satisfy the built-in sampling rules and the model's predicted range only. Clinical suitability and safety for an individual patient (peritonitis risk, glucose load, intra-abdominal pressure tolerance, etc.) are not modelled."
+    ]
+  }
+}

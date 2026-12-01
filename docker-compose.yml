@@ -1,0 +1,7 @@
+services:
+  pd-recommend:
+    build: .
+    image: pd-ktv-recommend
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

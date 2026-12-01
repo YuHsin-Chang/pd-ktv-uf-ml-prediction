@@ -1,0 +1,4 @@
+* text=auto
+Dockerfile text eol=lf
+*.pkl binary
+*.png binary
