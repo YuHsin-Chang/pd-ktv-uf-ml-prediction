@@ -14,6 +14,8 @@ because the APD models had insufficient predictive performance.
 > approved by any regulatory authority. It does not replace clinical judgement;
 > every suggested prescription must be reviewed by a physician.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24710866.svg)](https://doi.org/10.5281/zenodo.24710866)
+
 **Version:** 1.0.0  ·  **Online demo:** [Hugging Face Spaces](https://huggingface.co/spaces/yuhsintw/pd-ktv-uf-ml-prediction) (may take about a minute to start if it has not been used recently)
 
 ---
@@ -138,7 +140,13 @@ npm run build      # rebuild app/frontend/dist after changes
 
 ## Citation
 
-If you use this code or tool, please cite the manuscript above. [Citation and Zenodo DOI to be added]
+If you use this code or tool, please cite the manuscript above and the software archive:
+
+> Wang I-K, Chang Y-H. PD Kt/V and Ultrafiltration Prediction and CAPD Prescription
+> Recommendation (v1.0.0). Zenodo; 2026. https://doi.org/10.5281/zenodo.24710866
+
+The DOI above refers to version 1.0.0. To cite the latest version, use the concept DOI
+[10.5281/zenodo.24710865](https://doi.org/10.5281/zenodo.24710865).
 
 ## Contact
 
