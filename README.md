@@ -2,7 +2,7 @@
 
 Code, trained models and a web tool accompanying the manuscript:
 
-> *[Manuscript title]* — I-Kuan Wang, Yu-Hsin Chang. [Journal], [Year]. DOI: [to be added]
+> *Prediction of Peritoneal Kt/V and Ultrafiltration and Assisting Peritoneal Dialysis Prescription by Machine Learning* — I-Kuan Wang, Yu-Hsin Chang. [Journal], [Year]. DOI: [to be added]
 
 China Medical University Hospital, Taiwan.
 
